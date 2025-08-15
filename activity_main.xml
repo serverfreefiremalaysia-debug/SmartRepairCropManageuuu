@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/btnRepairLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="মোবাইল সমস্যা লগ করুন" />
+
+    <Button
+        android:id="@+id/btnCropTracker"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="কৃষি স্প্রে ট্র্যাক করুন" />
+</LinearLayout>

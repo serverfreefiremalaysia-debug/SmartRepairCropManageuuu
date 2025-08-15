@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">স্মার্ট রিপেয়ার ও কৃষি ম্যানেজার</string>
+    <string name="repair_log">মোবাইল সমস্যা লগ</string>
+    <string name="crop_tracker">কৃষি ট্র্যাকিং</string>
+    <string name="save">সংরক্ষণ করুন</string>
+    <string name="model_hint">ফোনের মডেল</string>
+    <string name="issue_hint">সমস্যার বিবরণ</string>
+    <string name="temp_hint">IC তাপমাত্রা</string>
+</resources> 

@@ -1,0 +1,28 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/etCropName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="ফসলের নাম" />
+
+    <EditText
+        android:id="@+id/etSprayDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="স্প্রে করার তারিখ" />
+
+    <EditText
+        android:id="@+id/etDisease"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="রোগের নাম/লক্ষণ" />
+
+    <Button
+        android:id="@+id/btnSaveCrop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="সংরক্ষণ করুন" />
+</LinearLayout>
